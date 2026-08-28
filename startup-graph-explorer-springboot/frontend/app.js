@@ -3,7 +3,7 @@
 // Frontend JavaScript
 
 const API_BASE =
-  window.API_BASE || 'http://localhost:4000/api';
+  window.API_BASE || 'https://startup-graph-backend.onrender.com/api';
 
 let network = null;
 let allNodesDataSet = null;
