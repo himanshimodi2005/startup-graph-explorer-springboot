@@ -1,0 +1,9 @@
+backend/target/
+backend/.mvn/
+*.class
+*.log
+.DS_Store
+.idea/
+*.iml
+.vscode/
+node_modules/

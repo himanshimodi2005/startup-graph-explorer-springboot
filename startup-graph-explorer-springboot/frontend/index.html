@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Startup Ecosystem Explorer</title>
+<link rel="stylesheet" href="style.css" />
+<script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      Startup Ecosystem Explorer
+    </div>
+    <div class="search-wrap">
+      <input id="searchInput" type="text" placeholder="Search a person or company…" autocomplete="off" />
+      <div id="searchResults" class="search-results hidden"></div>
+    </div>
+    <div id="apiStatus" class="api-status">checking…</div>
+  </header>
+
+  <main class="layout">
+    <section class="panel graph-panel">
+      <div class="panel-header">
+        <h2>Network</h2>
+        <span class="hint">Click a node to inspect it</span>
+      </div>
+      <div id="graphContainer" class="graph-container">
+        <div id="graphLoading" class="state-message">Loading graph…</div>
+      </div>
+    </section>
+
+    <aside class="panel side-panel">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="detail">Details</button>
+        <button class="tab-btn" data-tab="path">Path finder</button>
+        <button class="tab-btn" data-tab="coinvest">Co-investors</button>
+      </div>
+
+      <div id="tab-detail" class="tab-content active">
+        <div id="detailEmpty" class="state-message">Select a person or company to see details here.</div>
+        <div id="detailContent" class="hidden"></div>
+      </div>
+
+      <div id="tab-path" class="tab-content">
+        <p class="tab-desc">Find the shortest connection between two people, across founders, investors, employers and board seats.</p>
+        <input id="pathFrom" type="text" placeholder="From (e.g. Ava Chen)" />
+        <input id="pathTo" type="text" placeholder="To (e.g. Isabella Rossi)" />
+        <button id="pathBtn" class="primary-btn">Find path</button>
+        <div id="pathResult" class="result-block"></div>
+      </div>
+
+      <div id="tab-coinvest" class="tab-content">
+        <p class="tab-desc">Find investors who share a portfolio company with this investor, but who they've never directly co-invested alongside in the same round.</p>
+        <input id="coinvestInput" type="text" placeholder="Investor name (e.g. Helen Cheng)" />
+        <button id="coinvestBtn" class="primary-btn">Find candidates</button>
+        <div id="coinvestResult" class="result-block"></div>
+      </div>
+    </aside>
+  </main>
+
+  <script>
+    // Change this to your deployed backend URL when hosting the frontend
+    // separately (e.g. Vercel/Netlify frontend + Render/Railway backend).
+    window.API_BASE = 'http://localhost:4000/api';
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

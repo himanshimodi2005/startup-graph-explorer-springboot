@@ -1,0 +1,80 @@
+{
+  "people": [
+    { "name": "Ava Chen", "role": "Founder", "title": "CEO" },
+    { "name": "Marcus Ridley", "role": "Founder", "title": "CTO" },
+    { "name": "Priya Nair", "role": "Founder", "title": "CEO" },
+    { "name": "Diego Marín", "role": "Founder", "title": "CEO" },
+    { "name": "Leila Farouk", "role": "Founder", "title": "CTO" },
+    { "name": "Tomás Alvez", "role": "Founder", "title": "CEO" },
+    { "name": "Grace Kim", "role": "Founder", "title": "COO" },
+    { "name": "Noah Bergström", "role": "Founder", "title": "CEO" },
+    { "name": "Isabella Rossi", "role": "Founder", "title": "CEO" },
+    { "name": "Samuel Okoro", "role": "Founder", "title": "CTO" },
+    { "name": "Helen Cheng", "role": "Investor", "title": "General Partner, Northbridge Ventures" },
+    { "name": "Robert Vance", "role": "Investor", "title": "Managing Partner, Vance Capital" },
+    { "name": "Aisha Kapoor", "role": "Investor", "title": "Partner, Delta Seed Fund" },
+    { "name": "Julian Meyer", "role": "Investor", "title": "Angel Investor" },
+    { "name": "Sofia Petrova", "role": "Investor", "title": "Partner, Arcline Partners" },
+    { "name": "Ben Whitfield", "role": "Investor", "title": "General Partner, Northbridge Ventures" },
+    { "name": "Naomi Sato", "role": "Investor", "title": "Angel Investor" },
+    { "name": "Carlos Mendez", "role": "Investor", "title": "Partner, Delta Seed Fund" },
+    { "name": "Fatima Zahra", "role": "Advisor", "title": "Independent Board Member" },
+    { "name": "Erik Johansson", "role": "Advisor", "title": "Independent Board Member" }
+  ],
+  "companies": [
+    { "name": "Fernway", "sector": "Logistics", "founded": 2019, "stage": "Series B" },
+    { "name": "Lumenote", "sector": "EdTech", "founded": 2020, "stage": "Series A" },
+    { "name": "Cobalt Health", "sector": "HealthTech", "founded": 2018, "stage": "Series C" },
+    { "name": "Rivet Robotics", "sector": "Robotics", "founded": 2021, "stage": "Seed" },
+    { "name": "Pixel Harbor", "sector": "Gaming", "founded": 2017, "stage": "Series B" },
+    { "name": "Northline Energy", "sector": "CleanTech", "founded": 2019, "stage": "Series A" },
+    { "name": "Verdant Foods", "sector": "AgTech", "founded": 2020, "stage": "Seed" },
+    { "name": "Cadence Pay", "sector": "FinTech", "founded": 2016, "stage": "Series C" },
+    { "name": "Aurora Freight", "sector": "Logistics", "founded": 2021, "stage": "Seed" },
+    { "name": "Solace AI", "sector": "AI/ML", "founded": 2022, "stage": "Seed" }
+  ],
+  "founded": [
+    { "person": "Ava Chen", "company": "Fernway" },
+    { "person": "Marcus Ridley", "company": "Fernway" },
+    { "person": "Priya Nair", "company": "Lumenote" },
+    { "person": "Diego Marín", "company": "Cobalt Health" },
+    { "person": "Leila Farouk", "company": "Rivet Robotics" },
+    { "person": "Tomás Alvez", "company": "Pixel Harbor" },
+    { "person": "Grace Kim", "company": "Northline Energy" },
+    { "person": "Noah Bergström", "company": "Verdant Foods" },
+    { "person": "Isabella Rossi", "company": "Cadence Pay" },
+    { "person": "Samuel Okoro", "company": "Aurora Freight" },
+    { "person": "Samuel Okoro", "company": "Solace AI" }
+  ],
+  "invested": [
+    { "person": "Helen Cheng", "company": "Fernway", "round": "Series A", "amount": 4200000, "date": "2020-05-01" },
+    { "person": "Ben Whitfield", "company": "Fernway", "round": "Series A", "amount": 4200000, "date": "2020-05-01" },
+    { "person": "Helen Cheng", "company": "Aurora Freight", "round": "Seed", "amount": 900000, "date": "2022-02-14" },
+    { "person": "Robert Vance", "company": "Fernway", "round": "Series B", "amount": 12000000, "date": "2022-01-10" },
+    { "person": "Robert Vance", "company": "Cobalt Health", "round": "Series C", "amount": 30000000, "date": "2023-03-01" },
+    { "person": "Aisha Kapoor", "company": "Lumenote", "round": "Seed", "amount": 1500000, "date": "2020-08-20" },
+    { "person": "Carlos Mendez", "company": "Lumenote", "round": "Seed", "amount": 1500000, "date": "2020-08-20" },
+    { "person": "Aisha Kapoor", "company": "Rivet Robotics", "round": "Seed", "amount": 2000000, "date": "2021-11-05" },
+    { "person": "Julian Meyer", "company": "Rivet Robotics", "round": "Seed", "amount": 2000000, "date": "2021-11-05" },
+    { "person": "Julian Meyer", "company": "Solace AI", "round": "Seed", "amount": 750000, "date": "2022-09-01" },
+    { "person": "Sofia Petrova", "company": "Pixel Harbor", "round": "Series A", "amount": 6000000, "date": "2019-06-12" },
+    { "person": "Sofia Petrova", "company": "Northline Energy", "round": "Series A", "amount": 5000000, "date": "2021-04-18" },
+    { "person": "Naomi Sato", "company": "Verdant Foods", "round": "Seed", "amount": 1100000, "date": "2021-01-22" },
+    { "person": "Naomi Sato", "company": "Solace AI", "round": "Seed", "amount": 750000, "date": "2022-09-01" },
+    { "person": "Carlos Mendez", "company": "Cadence Pay", "round": "Series B", "amount": 15000000, "date": "2021-07-30" },
+    { "person": "Ben Whitfield", "company": "Cobalt Health", "round": "Series B", "amount": 18000000, "date": "2021-09-15" },
+    { "person": "Robert Vance", "company": "Aurora Freight", "round": "Seed", "amount": 900000, "date": "2022-02-14" }
+  ],
+  "worked_at": [
+    { "person": "Marcus Ridley", "company": "Cobalt Health", "role": "Senior Engineer", "start": 2016, "end": 2019 },
+    { "person": "Leila Farouk", "company": "Pixel Harbor", "role": "Lead Robotics Engineer", "start": 2017, "end": 2020 },
+    { "person": "Samuel Okoro", "company": "Fernway", "role": "Head of Data", "start": 2019, "end": 2021 },
+    { "person": "Isabella Rossi", "company": "Northline Energy", "role": "VP Finance", "start": 2019, "end": 2021 }
+  ],
+  "board_member_of": [
+    { "person": "Fatima Zahra", "company": "Fernway" },
+    { "person": "Erik Johansson", "company": "Cobalt Health" },
+    { "person": "Fatima Zahra", "company": "Rivet Robotics" },
+    { "person": "Erik Johansson", "company": "Cadence Pay" }
+  ]
+}
